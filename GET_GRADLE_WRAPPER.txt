@@ -1,0 +1,4 @@
+To complete the Gradle wrapper setup, run this command inside the JarvisApp folder:
+  gradle wrapper --gradle-version 8.2
+
+Or open the project in Android Studio — it will handle this automatically.
